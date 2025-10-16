@@ -1,0 +1,9 @@
+streamlit
+pandas
+folium
+streamlit-folium
+plotly
+python-dotenv
+pydantic-ai[google]
+google-generativeai
+tabulate

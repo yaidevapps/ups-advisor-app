@@ -1,0 +1,57 @@
+[theme]
+# A neutral, dark gray for interactive elements.
+primaryColor="#640D0D"
+
+# Pure white background to match the target design.
+backgroundColor="#fafafa"
+
+# A very light off-white for input backgrounds for subtle contrast.
+secondaryBackgroundColor="#e4e4e7"
+
+# A near-black for text for high readability.
+textColor="#3f3f46"
+
+# The primary font will be loaded via CSS. This is a safe fallback.
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter&display=swap"
+
+headingFontSizes=["3.815rem", "3.052rem", "2.441rem", "1.953rem", "1.563rem", "1.25rem"]
+
+headingFontWeights=[300, 300, 300, 300, 300, 300]
+
+baseFontWeight=300
+
+baseRadius="0.625rem"
+
+borderColor="#e4e4e7"
+
+showSidebarBorder=true
+
+showWidgetBorder=true
+
+dataframeHeaderBackgroundColor="#f4f4f5"
+
+redColor="#640D0D"
+orangeColor="#e0592a"
+yellowColor="#fde047"
+greenColor="#166534"
+violetColor="#5b21b6"
+blueColor="#075985"
+grayColor="#6b7280"
+
+[theme.sidebar]
+backgroundColor="#f4f4f5"
+
+[ui]
+# Hides the colored bar at the top of the app for a cleaner look.
+# The hamburger menu for the sidebar remains visible.
+hideTopBar=true
+
+[server]
+# Automatically re-run the script when the source file is saved.
+# Highly recommended for a faster development workflow.
+runOnSave = true
+
+[client]
+# Hides the "Deploy" button and other options from the toolbar for a
+# cleaner, more production-ready appearance.
+toolbarMode = "minimal"
